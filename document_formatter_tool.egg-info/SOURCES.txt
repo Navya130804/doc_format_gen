@@ -1,0 +1,15 @@
+setup.py
+config/__init__.py
+config/settings.py
+config/styles.py
+document_formatter_tool.egg-info/PKG-INFO
+document_formatter_tool.egg-info/SOURCES.txt
+document_formatter_tool.egg-info/dependency_links.txt
+document_formatter_tool.egg-info/top_level.txt
+generators/__init__.py
+generators/excel_generator.py
+generators/pdf_generator.py
+generators/word_generator.py
+utils/__init__.py
+utils/data_processor.py
+utils/document_detector.py

@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: document_formatter_tool
+Version: 1.0.0
+Summary: A tool to generate professionally formatted documents from JSON data.
+Dynamic: summary
